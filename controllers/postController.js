@@ -37,6 +37,7 @@ export const createPost = async(req, res) => {
         });
                    
     }catch (error) {
+          console.error("CreatePost error:", error); 
         return res.status(statusCodes.INTERNAL_SERVER_ERROR).json({
             success: false,
             message: "Failed to create post",

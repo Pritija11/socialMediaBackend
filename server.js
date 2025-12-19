@@ -4,6 +4,8 @@ import helmet from 'helmet';
 import morgan from 'morgan';
 import userRoute from './routes/authRoute.js';
 import profileRoute from './routes/profileRoute.js';
+import postRoute from './routes/postRoute.js';
+import likeRoute from './routes/likeRoute.js';
 dotenv.config();
 
 const app = express();
@@ -23,6 +25,12 @@ app.use('/api/users', userRoute);
 
 // profile routes
 app.use("/api/profile", profileRoute);
+
+// post routes
+app.use("/api/posts", postRoute);
+
+// like routes
+app.use("/api/likes", likeRoute);
 
 const PORT = process.env.PORT || 5000;
 

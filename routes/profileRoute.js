@@ -1,6 +1,6 @@
 
 import express from 'express';
-import {authenticate} from '../middlewares/authMiddleware.js';
+import {authenticate} from '../Middlewares/authMiddleware.js';
 import upload from "../Middlewares/uploadMiddleware.js";
 import {updateBio, updateProfilePicture, getProfile, deleteBio, deleteProfilePicture} from '../controllers/profileController.js';
 import {validateBio, validateProfilePic} from '../validations/profileValidator.js';

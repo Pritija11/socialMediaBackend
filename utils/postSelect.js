@@ -1,5 +1,5 @@
 
-import { safeUserSelect } from "./userSelect";  
+import { safeUserSelect } from "../utils/userSelect.js";  
 
 // public fields of post
 
@@ -9,7 +9,7 @@ export const safePostSelect = {
     imageUrl: true,
     createdAt: true,
     updatedAt: true,
-    user: {
+    author: {
         select: safeUserSelect
     },
 };
